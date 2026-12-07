@@ -328,4 +328,4 @@ Every error is JSON: `{ "status": "error", "message": "...", "errors": [{ "field
 
 ## AI Usage
 
-Generative AI (Anthropic Claude) was used to help write and review parts of the code and this README, as permitted for this assignment. It is declared in the AI Usage Declaration form submitted on D2L. I reviewed, ran and tested the code and can explain every part of it.
+Generative AI (Anthropic Claude) was used to help write and review parts of the code, as permitted for this assignment. It is declared in the AI Usage Declaration form submitted on D2L. I reviewed, ran and tested the code and can explain every part of it.
