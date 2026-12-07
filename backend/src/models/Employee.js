@@ -17,6 +17,8 @@ const employeeSchema = new mongoose.Schema(
     salary: { type: Number, required: true, min: [0.01, 'Salary must be positive'] },
     date_of_joining: { type: Date, required: true },
     department: { type: String, required: true, trim: true, maxlength: 100 },
+    // Public path of the stored image (e.g. "/uploads/<random>.png"); the bytes live on disk, not in MongoDB
+    profile_picture: { type: String, default: null, maxlength: 200 },
     // Relationship: the user who owns (created) this employee
     user: {
       type: mongoose.Schema.Types.ObjectId,

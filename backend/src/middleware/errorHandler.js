@@ -1,5 +1,6 @@
 const logger = require('../config/logger');
 const AppError = require('../utils/AppError');
+const { removeUploaded } = require('../utils/files');
 
 exports.notFound = (req, _res, next) => {
   next(new AppError(404, `Route not found: ${req.method} ${req.originalUrl}`));
@@ -8,6 +9,7 @@ exports.notFound = (req, _res, next) => {
 // Centralized error handler: always JSON, never leaks internals
 // eslint-disable-next-line no-unused-vars
 exports.errorHandler = (err, req, res, _next) => {
+  removeUploaded(req.file); // any error after a file was stored -> delete the orphan file
   let status = err.statusCode || 500;
   let message = err.message;
   let details = err.details;
