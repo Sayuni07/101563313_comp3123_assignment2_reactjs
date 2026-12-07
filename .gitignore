@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+# env files (secrets)
+.env
+.env.*
+!.env.example
+# logs
+backend/logs/*.log
+!backend/logs/.gitkeep
+npm-debug.log*
+# uploaded user files
+backend/uploads/*
+!backend/uploads/.gitkeep
+# builds
+frontend/dist/
+.DS_Store
