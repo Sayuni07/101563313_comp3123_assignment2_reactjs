@@ -158,4 +158,6 @@ a { color: var(--primary); }
   .table td[data-label="Position"]::before, .table td[data-label="Department"]::before { content: attr(data-label) ': '; color: var(--muted); font-size: .85rem; }
   .table td.actions { grid-column: 1 / -1; text-align: left; padding-top: .5rem; }
   .table td.right { text-align: left; }
+  .table td.hide-sm { display: none; }
+  .table td[data-label="Position"], .table td[data-label="Department"] { font-size: .9rem; }
 }
