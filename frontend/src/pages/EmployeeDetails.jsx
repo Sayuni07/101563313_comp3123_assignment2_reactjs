@@ -8,8 +8,7 @@ import Avatar from '../components/Avatar';
 import ConfirmDialog from '../components/ConfirmDialog';
 import { ErrorState, Spinner } from '../components/Status';
 import { formatDate, formatSalary, fullName } from '../utils/format';
-
-export const isValidId = (id) => /^[a-f0-9]{24}$/i.test(id || '');
+import { isValidId } from '../utils/validation';
 
 export default function EmployeeDetails() {
   const { id } = useParams();

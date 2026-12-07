@@ -68,3 +68,6 @@ export function validateImage(file) {
   if (file.size > MAX_FILE_MB * 1024 * 1024) return `File too large. Maximum size is ${MAX_FILE_MB} MB.`;
   return '';
 }
+
+// MongoDB ObjectId format (checked before calling the API)
+export const isValidId = (id) => /^[a-f0-9]{24}$/i.test(id || '');

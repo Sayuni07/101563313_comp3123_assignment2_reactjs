@@ -7,7 +7,7 @@ import { getErrorMessage, getFieldErrors } from '../api/errors';
 import { useToast } from '../context/ToastContext';
 import { ErrorState, Spinner } from '../components/Status';
 import { fullName } from '../utils/format';
-import { isValidId } from './EmployeeDetails';
+import { isValidId } from '../utils/validation';
 
 export default function EmployeeEdit() {
   const { id } = useParams();
