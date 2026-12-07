@@ -2,11 +2,11 @@
  * Two-user ownership + security test. Run with the server already started:
  *   npm start            (terminal 1)
  *   npm run test:security (terminal 2)
- * Uses BASE_URL (default http://localhost:3000). Prints PASS/FAIL per check.
+ * Uses BASE_URL (default http://localhost:5000). Prints PASS/FAIL per check.
  * Tip: raise AUTH_RATE_LIMIT_MAX (e.g. 100) in .env before running, then lower it
  * again to demonstrate the 429 with the final rate-limit check at the bottom.
  */
-const BASE = process.env.BASE_URL || 'http://localhost:3000';
+const BASE = process.env.BASE_URL || 'http://localhost:5000';
 const suffix = Date.now().toString().slice(-6);
 let failed = 0;
 
